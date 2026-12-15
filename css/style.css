@@ -116,7 +116,7 @@ h2.big{font-size:clamp(38px,5vw,60px)}
 /* ---------- celular: estrutura da referência (foto cheia, logo, título central, avatares, botão) ---------- */
 @media (max-width:899px){
   .nav{top:10px;padding:8px 10px 8px 18px}.nav__links{display:none}.nav__logo img{height:34px}
-  .hero{display:block;padding:72px 0 28px;min-height:100svh;background:var(--bg)}
+  .hero{display:block;padding:72px 0 28px;min-height:auto;background:var(--bg)}
   .hero__ring{display:none}
   .hero__photo{position:relative;right:auto;bottom:auto;width:100%;max-width:none;height:clamp(250px,40svh,420px);aspect-ratio:auto;margin-top:-18px}
   .hero__photo::before{inset:0 -10% 10%;background:radial-gradient(closest-side,rgb(143 214 226 / .38),rgb(15 76 92 / .2) 60%,transparent 80%)}
@@ -212,7 +212,7 @@ body:has(dialog[open]){overflow:hidden}
 .fld select{padding-right:46px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
 
 /* ---------- faixa de resultado: número grande + curva de crescimento ---------- */
-.stats{position:relative;overflow:hidden;background:var(--bg);padding:clamp(80px,10vw,130px) 0 calc(var(--r) + clamp(70px,8vw,110px))}
+.stats{position:relative;overflow:hidden;background:var(--bg);padding:clamp(40px,6vw,70px) 0 calc(var(--r) + clamp(70px,8vw,110px))}
 .stats__glow{position:absolute;right:-10%;top:10%;width:min(760px,110vw);height:560px;background:radial-gradient(closest-side,rgb(143 214 226 / .16),transparent);pointer-events:none}
 .stats__wrap{position:relative;display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,6vw,90px);align-items:center}
 .stats__kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
