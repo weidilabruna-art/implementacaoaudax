@@ -125,7 +125,7 @@ h2.big{font-size:clamp(38px,5vw,60px)}
   .hero__content>*{max-width:none}
   .hero__logo{display:block;margin:0 auto clamp(8px,1.6svh,16px);height:clamp(44px,7svh,66px);width:auto}
   h1{font-size:clamp(21px,min(6.4vw,3.7svh),32px);text-transform:uppercase;line-height:1.18}
-  .hero__lead{display:none}
+  .hero__lead{display:block;margin-top:12px;font-size:14px;line-height:1.45}
   .hero__proof{flex-direction:column;gap:8px;margin-top:clamp(10px,2svh,22px);text-align:center}
   .avatars i{width:32px;height:32px}
   .hero__proof b{display:block;font-size:clamp(18px,2.8svh,22px);margin-bottom:2px}
