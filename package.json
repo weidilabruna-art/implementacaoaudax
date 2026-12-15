@@ -1,0 +1,14 @@
+{
+  "name": "publicar-audax",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "private": true
+}
