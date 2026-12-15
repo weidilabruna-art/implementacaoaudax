@@ -1,4 +1,6 @@
-<!DOCTYPE html><html lang="pt-BR"><head>
+<!doctype html>
+<html lang="pt-BR">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -11,8 +13,8 @@
 <meta property="og:image" content="images/rubens-2.webp">
 <link rel="preload" as="image" href="images/corte-3.webp" media="(min-width:900px)" fetchpriority="high">
 <link rel="preload" as="image" imagesrcset="images/corte-2-480.webp 480w, images/corte-2-640.webp 640w, images/corte-2h.webp 780w" imagesizes="min(100vw, 42vh)" media="(max-width:899px)" fetchpriority="high">
-<link rel="preload" href="fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="preload" href="fonts/clash-display-700.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/clash-display-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23051c23'/%3E%3Cpath d='M6 22 16 8l10 14h-5l-5-7-5 7z' fill='%238fd6e2'/%3E%3C/svg%3E">
 <style>@font-face{font-family:'Clash Display';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/clash-display-400.woff2') format('woff2')}
 @font-face{font-family:'Clash Display';font-weight:500;font-style:normal;font-display:swap;src:url('fonts/clash-display-500.woff2') format('woff2')}
@@ -214,8 +216,8 @@ body:has(dialog[open]){overflow:hidden}
 .growth{margin:0;position:relative}
 .growth svg{width:100%;height:auto;display:block;overflow:visible}
 .g-axis line{stroke:rgb(255 255 255 / .16);stroke-width:1}
-.g-area{fill:url(index_1.html#ga);opacity:0}
-.g-line{fill:none;stroke:url(index_1.html#gl);stroke-width:4;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;filter:drop-shadow(0 0 10px rgb(143 214 226 / .5))}
+.g-area{fill:url(#ga);opacity:0}
+.g-line{fill:none;stroke:url(#gl);stroke-width:4;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;filter:drop-shadow(0 0 10px rgb(143 214 226 / .5))}
 .g-mark{opacity:0;transition:opacity .5s,transform .5s var(--ease)}
 .g-mark.is-on{opacity:1}
 .g-mark circle{fill:var(--bg);stroke:var(--acc-l);stroke-width:3}
@@ -269,7 +271,7 @@ body:has(dialog[open]){overflow:hidden}
   <nav class="nav__links" aria-label="Principal">
     <a href="#inicio">Início</a><a href="#para-quem">Para quem</a><a href="#entregas">O que você recebe</a><a href="#rubens">Quem é Rubens</a>
   </nav>
-  <a class="btn btn--sm" href="#aplicar" data-cta="" data-magnetic="" role="button"><span class="btn__label">Aplicar agora</span></a>
+  <a class="btn btn--sm" href="#aplicar" data-cta data-magnetic role="button"><span class="btn__label">Aplicar agora</span></a>
 </header>
 
 <main>
@@ -284,10 +286,10 @@ body:has(dialog[open]){overflow:hidden}
     </figure>
     <div class="hero__content">
       <img class="hero__logo" src="images/logo-sessao.webp" srcset="images/logo-sessao-280.webp 280w, images/logo-sessao-400.webp 400w, images/logo-sessao.webp 536w" sizes="219px" alt="Sessão de Implementação" width="219" height="56">
-      <h1 data-hero="">Crie, venda e escale seu curso ou mentoria para <em>R$20 mil a R$100 mil+ por mês.</em></h1>
-      <p class="hero__lead" data-hero="">Na implementação, transformamos seu conhecimento em um <strong>negócio digital</strong> e te acompanhamos na execução e na escala.</p>
-      <div class="cta-frame" data-hero="">
-        <a class="btn btn--lg" href="#aplicar" data-cta="" data-magnetic="" role="button"><span class="btn__label">Aplicar para a implementação</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      <h1 data-hero>Crie, venda e escale seu curso ou mentoria para <em>R$20 mil a R$100 mil+ por mês.</em></h1>
+      <p class="hero__lead" data-hero>Na implementação, transformamos seu conhecimento em um <strong>negócio digital</strong> e te acompanhamos na execução e na escala.</p>
+      <div class="cta-frame" data-hero>
+        <a class="btn btn--lg" href="#aplicar" data-cta data-magnetic role="button"><span class="btn__label">Aplicar para a implementação</span><span class="btn__arrow" aria-hidden="true">→</span></a>
         
       </div>
     </div>
@@ -297,22 +299,22 @@ body:has(dialog[open]){overflow:hidden}
     <div class="stats__glow" aria-hidden="true"></div>
     <div class="wrap stats__wrap">
       <div class="stats__lead">
-        <p class="stats__kicker" data-reveal="">O que a estrutura já gerou</p>
-        <b class="stats__big" data-reveal=""><span data-count="10" data-prefix="R$ " data-suffix=" milhões">R$ 10 milhões</span></b>
-        <p class="stats__text" data-reveal="">em vendas com a estrutura e a metodologia, ajudando dezenas de profissionais a transformar conhecimento em negócio.</p>
+        <p class="stats__kicker" data-reveal>O que a estrutura já gerou</p>
+        <b class="stats__big" data-reveal><span data-count="10" data-prefix="R$ " data-suffix=" milhões">R$ 10 milhões</span></b>
+        <p class="stats__text" data-reveal>em vendas com a estrutura e a metodologia, ajudando dezenas de profissionais a transformar conhecimento em negócio.</p>
       </div>
-      <figure class="growth" data-reveal="">
+      <figure class="growth" data-reveal>
         <svg viewBox="0 0 620 380" role="img" aria-label="Curva de crescimento: de um conhecimento sem negócio até R$ 20 mil e R$ 100 mil ou mais por mês">
           <defs>
-            <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#58b6c7"></stop><stop offset="1" stop-color="#dff6f9"></stop></linearGradient>
-            <linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd6e2" stop-opacity=".28"></stop><stop offset="1" stop-color="#8fd6e2" stop-opacity="0"></stop></linearGradient>
+            <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#58b6c7"/><stop offset="1" stop-color="#dff6f9"/></linearGradient>
+            <linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd6e2" stop-opacity=".28"/><stop offset="1" stop-color="#8fd6e2" stop-opacity="0"/></linearGradient>
           </defs>
-          <g class="g-axis"><line x1="20" y1="340" x2="600" y2="340"></line><line x1="20" y1="340" x2="20" y2="20"></line></g>
-          <path class="g-area" d="M20 340 C150 336 250 318 330 250 S500 60 600 26 L600 340 Z"></path>
-          <path class="g-line" id="gpath" d="M20 340 C150 336 250 318 330 250 S500 60 600 26" pathLength="1000"></path>
-          <g class="g-mark" data-at="0.04"><circle r="7"></circle><text x="34" y="322">Conhecimento sem negócio</text></g>
-          <g class="g-mark" data-at="0.55"><circle r="7"></circle><text x="-12" y="-22" text-anchor="end">R$ 20 mil por mês</text></g>
-          <g class="g-mark" data-at="1"><circle r="9"></circle><text x="-16" y="-22" text-anchor="end">R$ 100 mil+ por mês</text></g>
+          <g class="g-axis"><line x1="20" y1="340" x2="600" y2="340"/><line x1="20" y1="340" x2="20" y2="20"/></g>
+          <path class="g-area" d="M20 340 C150 336 250 318 330 250 S500 60 600 26 L600 340 Z"/>
+          <path class="g-line" id="gpath" d="M20 340 C150 336 250 318 330 250 S500 60 600 26" pathLength="1000"/>
+          <g class="g-mark" data-at="0.04"><circle r="7"/><text x="34" y="322">Conhecimento sem negócio</text></g>
+          <g class="g-mark" data-at="0.55"><circle r="7"/><text x="-12" y="-22" text-anchor="end">R$ 20 mil por mês</text></g>
+          <g class="g-mark" data-at="1"><circle r="9"/><text x="-16" y="-22" text-anchor="end">R$ 100 mil+ por mês</text></g>
         </svg>
       </figure>
     </div>
@@ -320,25 +322,25 @@ body:has(dialog[open]){overflow:hidden}
 
   <section class="band band--light" id="cenarios">
     <div class="wrap">
-      <h2 class="scen__title" data-reveal="">Provavelmente você está em um desses cenários:</h2>
+      <h2 class="scen__title" data-reveal>Provavelmente você está em um desses cenários:</h2>
       <div class="scen scen--c"><div class="cards"><article class="card" style="--i:0"><span class="card__n">1</span><p>Sabe que seu conhecimento vale muito, mas ainda não conseguiu transformá-lo em um negócio digital.</p></article><article class="card" style="--i:1"><span class="card__n">2</span><p>Já tem um curso ou mentoria, mas as vendas não são constantes e você não sabe o que precisa mudar para finalmente escalar.</p></article><article class="card" style="--i:2"><span class="card__n">3</span><p>Tem a agenda cheia e ganha bem, mas percebe que está preso(a) à própria rotina e busca mais liberdade.</p></article></div></div>
     </div>
   </section>
 
   <section class="band band--petrol who" id="para-quem">
     <div class="wrap who__grid">
-      <h2 class="who__title" data-reveal="">Para quem é essa implementação?</h2>
+      <h2 class="who__title" data-reveal>Para quem é essa implementação?</h2>
       <ul class="who__list">
         <li class="who__item">
-          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"></circle><path d="M8.5 14.5l4 4 7-8.5"></path></svg>
+          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"/><path d="M8.5 14.5l4 4 7-8.5"/></svg>
           <p>Profissionais e especialistas que querem <mark>transformar seu conhecimento em um negócio digital pronto para vender.</mark></p>
         </li>
         <li class="who__item">
-          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"></circle><path d="M8.5 14.5l4 4 7-8.5"></path></svg>
+          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"/><path d="M8.5 14.5l4 4 7-8.5"/></svg>
           <p>Quem quer <mark>construir um posicionamento forte,</mark> atrair as pessoas certas todos os dias e gerar vendas de forma orgânica.</p>
         </li>
         <li class="who__item">
-          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"></circle><path d="M8.5 14.5l4 4 7-8.5"></path></svg>
+          <svg class="who__check" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5"/><path d="M8.5 14.5l4 4 7-8.5"/></svg>
           <p>Quem quer <mark>escalar seu curso ou mentoria</mark> com uma estrutura digital e comercial que gere previsibilidade, lucro e crescimento.</p>
         </li>
       </ul>
@@ -347,7 +349,7 @@ body:has(dialog[open]){overflow:hidden}
 
   <section class="band band--dark steps-sec" id="entregas">
     <div class="wrap">
-      <h2 class="big" data-reveal="">E você vai ter:</h2>
+      <h2 class="big" data-reveal>E você vai ter:</h2>
       <ol class="stairs">
         <li class="step" style="--i:0"><h3>Curso e mentoria</h3><p>Curso e/ou mentoria estruturados, com entrega e método validados.</p></li>
         <li class="step" style="--i:1"><h3>Página de vendas e funil</h3><p>Página de vendas e funil prontos, com copy para seus criativos.</p></li>
@@ -360,16 +362,16 @@ body:has(dialog[open]){overflow:hidden}
 
   <section class="band band--light about" id="rubens">
     <div class="wrap about__grid">
-      <figure class="about__photo" data-parallax=""><img src="images/rubens-2.webp" alt="Rubens Godoy" width="900" height="900" loading="lazy" decoding="async" fetchpriority="low"></figure>
+      <figure class="about__photo" data-parallax><img src="images/rubens-2.webp" alt="Rubens Godoy" width="900" height="900" loading="lazy" decoding="async" fetchpriority="low"></figure>
       <div>
-        <h2 data-reveal="">Quem é Rubens Godoy?</h2>
-        <p class="lead" data-reveal="">Cristão, casado com a Weidila e estrategista digital com anos de experiência em marketing, tráfego e funis de vendas.</p>
-        <p data-reveal="">Ajuda profissionais, especialistas e empresários a transformarem seu conhecimento em um negócio sólido no digital, com uma estrutura e metodologia que já geraram mais de R$10 milhões em vendas.</p>
-        <h3 data-reveal="">Rubens já ajudou dezenas de profissionais a:</h3>
+        <h2 data-reveal>Quem é Rubens Godoy?</h2>
+        <p class="lead" data-reveal>Cristão, casado com a Weidila e estrategista digital com anos de experiência em marketing, tráfego e funis de vendas.</p>
+        <p data-reveal>Ajuda profissionais, especialistas e empresários a transformarem seu conhecimento em um negócio sólido no digital, com uma estrutura e metodologia que já geraram mais de R$10 milhões em vendas.</p>
+        <h3 data-reveal>Rubens já ajudou dezenas de profissionais a:</h3>
         <ul class="dash">
-          <li data-reveal="">Transformarem conhecimento em um negócio</li>
-          <li data-reveal="">Construírem um posicionamento forte e atraírem os clientes certos</li>
-          <li data-reveal="">Terem mais previsibilidade, lucro e liberdade</li>
+          <li data-reveal>Transformarem conhecimento em um negócio</li>
+          <li data-reveal>Construírem um posicionamento forte e atraírem os clientes certos</li>
+          <li data-reveal>Terem mais previsibilidade, lucro e liberdade</li>
         </ul>
       </div>
     </div>
@@ -377,9 +379,9 @@ body:has(dialog[open]){overflow:hidden}
 
   <section class="band band--petrol final">
     <div class="wrap">
-      <h2 data-reveal="">Transforme seu conhecimento em um negócio digital pronto para vender.</h2>
-      <div class="cta-frame cta-frame--center" data-reveal="">
-        <a class="btn btn--lg" href="#aplicar" data-cta="" data-magnetic="" role="button"><span class="btn__label">Aplicar para a implementação</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      <h2 data-reveal>Transforme seu conhecimento em um negócio digital pronto para vender.</h2>
+      <div class="cta-frame cta-frame--center" data-reveal>
+        <a class="btn btn--lg" href="#aplicar" data-cta data-magnetic role="button"><span class="btn__label">Aplicar para a implementação</span><span class="btn__arrow" aria-hidden="true">→</span></a>
         
       </div>
     </div>
@@ -389,9 +391,9 @@ body:has(dialog[open]){overflow:hidden}
 <footer class="foot"><p>© <span id="ano">2026</span> por Rubens Godoy</p></footer>
 
 <dialog class="apply" id="aplicar" aria-labelledby="ap-title">
-  <form class="apply__box" method="dialog" novalidate="">
-    <button class="apply__x" type="button" data-close="" aria-label="Fechar">
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+  <form class="apply__box" method="dialog" novalidate>
+    <button class="apply__x" type="button" data-close aria-label="Fechar">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
     <div class="apply__top"><span class="apply__eyebrow" id="ap-eyebrow">Seu perfil</span><span class="apply__count">Etapa <b id="ap-n">1</b> de <b id="ap-t">2</b></span></div>
     <div class="apply__bar" aria-hidden="true"><i></i></div>
@@ -415,18 +417,17 @@ body:has(dialog[open]){overflow:hidden}
       </fieldset>
       <div class="pane pane--done" data-pane="done"><h3>Recebemos sua aplicação.</h3><p id="ap-msg">Entraremos em contato pelo WhatsApp.</p></div>
     </div>
-    <p class="apply__err" id="ap-err" role="alert" hidden=""></p>
+    <p class="apply__err" id="ap-err" role="alert" hidden></p>
     <button class="btn btn--block" type="button" id="ap-next"><span class="btn__label">Continuar</span><span class="btn__arrow" aria-hidden="true">→</span></button>
-    <button class="apply__back" type="button" id="ap-back" hidden="">Voltar</button>
+    <button class="apply__back" type="button" id="ap-back" hidden>Voltar</button>
     <p class="apply__notice" id="ap-notice">Cada aplicação é analisada com cuidado. Entraremos em contato pelo WhatsApp informado.</p>
-    <p class="apply__note" id="ap-note" hidden=""></p>
-    <p class="apply__foot"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"></rect><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg> Seus dados são usados apenas para contato</p>
+    <p class="apply__note" id="ap-note" hidden></p>
+    <p class="apply__foot"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg> Seus dados são usados apenas para contato</p>
   </form>
 </dialog>
 
-<script src="vendor/gsap.min.js?v=b2cff385" defer=""></script>
-<script src="vendor/ScrollTrigger.min.js?v=c07f2876" defer=""></script>
-<script src="js/main.js?v=d77f9758" defer=""></script>
-
-
-</body></html>
+<script src="vendor/gsap.min.js?v=b2cff385" defer></script>
+<script src="vendor/ScrollTrigger.min.js?v=c07f2876" defer></script>
+<script src="js/main.js?v=d77f9758" defer></script>
+</body>
+</html>
